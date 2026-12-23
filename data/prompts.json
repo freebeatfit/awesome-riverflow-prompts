@@ -1,0 +1,992 @@
+[
+  {
+    "id": "riverflow-27-0",
+    "title": "Snowy storefront at blue hour",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront on a snowy winter evening at blue hour, glowing warmly against the dusk as snow falls. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Fresh snow blankets the awning, window ledges and sidewalk, and soft snowflakes drift through the golden light spilling from the large windows, which reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Delicate frost edges the glass, potted boxwood shrubs and a snow-dusted bicycle rest by the entrance. Straight-on composition, realistic materials, quiet street with no people, no holiday decorations.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.7-pro",
+    "preview": "previews/riverflow-27-0.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/e218fd7c-82fe-4b8e-a03a-9e65842525fc/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.7-pro-20261222",
+      "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront on a snowy winter evening at blue hour, glowing warmly against the dusk as snow falls. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Fresh snow blankets the awning, window ledges and sidewalk, and soft snowflakes drift through the golden light spilling from the large windows, which reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Delicate frost edges the glass, potted boxwood shrubs and a snow-dusted bicycle rest by the entrance. Straight-on composition, realistic materials, quiet street with no people, no holiday decorations.",
+      "n": 1,
+      "aspect_ratio": "16:9",
+      "resolution": "4K"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/e218fd7c-82fe-4b8e-a03a-9e65842525fc/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 2149148,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/e218fd7c-82fe-4b8e-a03a-9e65842525fc/thumb-0.webp",
+        "width": 5120,
+        "height": 2880
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-27-1",
+    "title": "Spring storefront transformation",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "published",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Transform this snowy winter storefront into a warm golden-hour spring afternoon. Melt all snow and frost completely; replace the winter shrubs with blooming cherry blossom branches and lush green potted herbs, dry sunlit pavement with long warm shadows, and soft blue-gold spring sky. Preserve the exact hand-bent cursive \"OpenRouter\" neon sign, every letter and glow, the exact storefront facade, awning geometry, interior wood shelves, books, ceramics, pendant lights, and bicycle by the entrance.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.7-pro",
+    "preview": "previews/riverflow-27-1.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.7-pro-20261222",
+      "prompt": "Transform this snowy winter storefront into a warm golden-hour spring afternoon. Melt all snow and frost completely; replace the winter shrubs with blooming cherry blossom branches and lush green potted herbs, dry sunlit pavement with long warm shadows, and soft blue-gold spring sky. Preserve the exact hand-bent cursive \"OpenRouter\" neon sign, every letter and glow, the exact storefront facade, awning geometry, interior wood shelves, books, ceramics, pendant lights, and bicycle by the entrance.",
+      "aspect_ratio": "16:9",
+      "resolution": "4K",
+      "input_references": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/input-0.webp"
+          }
+        }
+      ],
+      "provider": {
+        "options": {
+          "sourceful": {
+            "use_demottle": true
+          }
+        }
+      }
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 2227872,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/thumb-0.webp",
+        "width": 5120,
+        "height": 2880
+      }
+    ],
+    "input_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/input-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 2149148,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/be4be322-89f4-49d0-b632-ad6d82fab41a/input-thumb-0.webp",
+        "width": 5120,
+        "height": 2880
+      }
+    ]
+  },
+  {
+    "id": "riverflow-27-2",
+    "title": "Verdant serum bottle",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Luxury commercial studio product photograph of a frosted amber glass dropper serum bottle standing on a smooth matte travertine cylinder against a seamless pastel sage-green studio cyclorama gradient. Minimalist cream textured paper label with razor-sharp embossed dark-forest serif typography reading \"VERDANT\", small crisp subheading \"BOTANICAL SERUM · 2.7\", and fine micro-type \"30 ML / 1.0 FL OZ\" centered below a delicate botanical leaf emblem. Soft diffused key light, clean specular highlight along the glass, velvety smooth gradient backdrop with zero blotches or mottling, 85mm macro lens.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.7-pro",
+    "preview": "previews/riverflow-27-2.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/422748e6-6475-4b9f-bab3-b9d769ac3a0a/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.7-pro-20261222",
+      "prompt": "Luxury commercial studio product photograph of a frosted amber glass dropper serum bottle standing on a smooth matte travertine cylinder against a seamless pastel sage-green studio cyclorama gradient. Minimalist cream textured paper label with razor-sharp embossed dark-forest serif typography reading \"VERDANT\", small crisp subheading \"BOTANICAL SERUM · 2.7\", and fine micro-type \"30 ML / 1.0 FL OZ\" centered below a delicate botanical leaf emblem. Soft diffused key light, clean specular highlight along the glass, velvety smooth gradient backdrop with zero blotches or mottling, 85mm macro lens.",
+      "aspect_ratio": "1:1",
+      "resolution": "4K",
+      "provider": {
+        "options": {
+          "sourceful": {
+            "use_demottle": true
+          }
+        }
+      }
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/422748e6-6475-4b9f-bab3-b9d769ac3a0a/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 1124966,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.7-pro-20261222/422748e6-6475-4b9f-bab3-b9d769ac3a0a/thumb-0.webp",
+        "width": 4096,
+        "height": 4096
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-26-0",
+    "title": "Snowy night storefront",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.6 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront on a snowy winter evening at blue hour, glowing warmly against the dusk as snow falls. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Fresh snow blankets the awning, window ledges and sidewalk, and soft snowflakes drift through the golden light spilling from the large windows, which reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Delicate frost edges the glass, potted boxwood shrubs and a snow-dusted bicycle rest by the entrance. Straight-on composition, realistic materials, quiet street with no people, no holiday decorations.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.6-pro",
+    "preview": "previews/riverflow-26-0.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/29b83d2e-3cfb-4b52-9e1f-b5203930cded/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.6-pro-20261029",
+      "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront on a snowy winter evening at blue hour, glowing warmly against the dusk as snow falls. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Fresh snow blankets the awning, window ledges and sidewalk, and soft snowflakes drift through the golden light spilling from the large windows, which reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Delicate frost edges the glass, potted boxwood shrubs and a snow-dusted bicycle rest by the entrance. Straight-on composition, realistic materials, quiet street with no people, no holiday decorations.",
+      "n": 1,
+      "aspect_ratio": "16:9"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/29b83d2e-3cfb-4b52-9e1f-b5203930cded/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 289066,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/29b83d2e-3cfb-4b52-9e1f-b5203930cded/thumb-0.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-26-1",
+    "title": "Twilight storefront",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.6 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront at blue hour, glowing warmly against the dusk. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Large windows reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Potted plants and a bicycle rest by the entrance, and golden light spills across the wet pavement in gentle reflections. Straight-on composition, realistic materials, quiet street with no people.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.6-pro",
+    "preview": "previews/riverflow-26-1.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/59b220ad-b085-4064-af62-a846496ddd60/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.6-pro-20261029",
+      "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront at blue hour, glowing warmly against the dusk. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Large windows reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Potted plants and a bicycle rest by the entrance, and golden light spills across the wet pavement in gentle reflections. Straight-on composition, realistic materials, quiet street with no people.",
+      "n": 1,
+      "aspect_ratio": "16:9"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/59b220ad-b085-4064-af62-a846496ddd60/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 247748,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/59b220ad-b085-4064-af62-a846496ddd60/thumb-0.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-26-2",
+    "title": "Neighborhood flower shop",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "published",
+    "model_version": "2.6 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Transform this storefront into a tasteful neighborhood flower shop on a bright, dry late-spring morning. Replace the shop interior and window display with a restrained, realistic selection of bouquets, potted flowers, and greenery, with a few organized flower buckets near the entrance. Make the sky and street clearly daytime, remove all wet pavement and reflections, use soft natural sunlight and realistic shadows, and turn off the neon glow while keeping the physical sign and the text \"OpenRouter\" perfectly clear and readable. Preserve the exact camera angle, framing, architecture, windows, door, bicycle, and surrounding buildings. Keep the result photorealistic and editorial, not overly decorated.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.6-pro",
+    "preview": "previews/riverflow-26-2.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.6-pro-20261029",
+      "prompt": "Transform this storefront into a tasteful neighborhood flower shop on a bright, dry late-spring morning. Replace the shop interior and window display with a restrained, realistic selection of bouquets, potted flowers, and greenery, with a few organized flower buckets near the entrance. Make the sky and street clearly daytime, remove all wet pavement and reflections, use soft natural sunlight and realistic shadows, and turn off the neon glow while keeping the physical sign and the text \"OpenRouter\" perfectly clear and readable. Preserve the exact camera angle, framing, architecture, windows, door, bicycle, and surrounding buildings. Keep the result photorealistic and editorial, not overly decorated.",
+      "n": 1,
+      "input_references": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/input-0.jpg"
+          }
+        }
+      ]
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 364840,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/thumb-0.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "input_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/input-0.jpg",
+        "media_type": "image/jpeg",
+        "size_bytes": 3728946,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/b9d4d318-213b-4051-b17c-0a13ba339db0/input-thumb-0.webp",
+        "width": 2752,
+        "height": 1536
+      }
+    ]
+  },
+  {
+    "id": "riverflow-26-3",
+    "title": "Transparent storefront sticker",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.6 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Circular die-cut sticker badge with a cozy glowing neon storefront icon and crisp bold text \"OpenRouter\", clean white sticker border, flat modern vector-style illustration, vibrant high contrast, isolated on a transparent background.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.6-pro",
+    "preview": "previews/riverflow-26-3.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/5abaa643-7e34-4e44-9138-95d54444f415/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.6-pro-20261029",
+      "prompt": "Circular die-cut sticker badge with a cozy glowing neon storefront icon and crisp bold text \"OpenRouter\", clean white sticker border, flat modern vector-style illustration, vibrant high contrast, isolated on a transparent background.",
+      "n": 1,
+      "background": "transparent"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/5abaa643-7e34-4e44-9138-95d54444f415/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 173898,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.6-pro-20261029/5abaa643-7e34-4e44-9138-95d54444f415/thumb-0.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-25-0",
+    "title": "Twilight storefront",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.5 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront at blue hour, glowing warmly against the dusk. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Large windows reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Potted plants and a bicycle rest by the entrance, and golden light spills across the wet pavement in gentle reflections. Straight-on composition, realistic materials, quiet street with no people.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.5-pro",
+    "preview": "previews/riverflow-25-0.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/3208af56-cc2d-411c-8534-4bee15de749e/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.5-pro-20260605",
+      "prompt": "Editorial architectural photograph of a contemporary neighborhood storefront at blue hour, glowing warmly against the dusk. Above the entrance, a warm-white neon sign in flowing hand-bent cursive reads exactly \"OpenRouter\", the only text in the scene. Large windows reveal a cozy, lived-in interior: wood shelves styled with books and ceramics, lush trailing plants, and soft pendant lighting. Potted plants and a bicycle rest by the entrance, and golden light spills across the wet pavement in gentle reflections. Straight-on composition, realistic materials, quiet street with no people.",
+      "n": 1,
+      "aspect_ratio": "16:9",
+      "resolution": "2K"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/3208af56-cc2d-411c-8534-4bee15de749e/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 440048,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/3208af56-cc2d-411c-8534-4bee15de749e/thumb-0.webp",
+        "width": 2560,
+        "height": 1440
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "riverflow-25-1",
+    "title": "Neighborhood flower shop",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "published",
+    "model_version": "2.5 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Transform this storefront into a tasteful neighborhood flower shop on a bright, dry late-spring morning. Replace the shop interior and window display with a restrained, realistic selection of bouquets, potted flowers, and greenery, with a few organized flower buckets near the entrance. Make the sky and street clearly daytime, remove all wet pavement and reflections, use soft natural sunlight and realistic shadows, and turn off the neon glow while keeping the physical sign and the text \"OpenRouter\" perfectly clear and readable. Preserve the exact camera angle, framing, architecture, windows, door, bicycle, and surrounding buildings. Keep the result photorealistic and editorial, not overly decorated.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.5-pro",
+    "preview": "previews/riverflow-25-1.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.5-pro-20260605",
+      "prompt": "Transform this storefront into a tasteful neighborhood flower shop on a bright, dry late-spring morning. Replace the shop interior and window display with a restrained, realistic selection of bouquets, potted flowers, and greenery, with a few organized flower buckets near the entrance. Make the sky and street clearly daytime, remove all wet pavement and reflections, use soft natural sunlight and realistic shadows, and turn off the neon glow while keeping the physical sign and the text \"OpenRouter\" perfectly clear and readable. Preserve the exact camera angle, framing, architecture, windows, door, bicycle, and surrounding buildings. Keep the result photorealistic and editorial, not overly decorated.",
+      "n": 1,
+      "input_references": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/input-0.jpg"
+          }
+        }
+      ]
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 141720,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/thumb-0.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "input_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/input-0.jpg",
+        "media_type": "image/jpeg",
+        "size_bytes": 3728946,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/abeb87e8-fc1c-4446-92a0-ab17bc2222ab/input-thumb-0.webp",
+        "width": 2752,
+        "height": 1536
+      }
+    ]
+  },
+  {
+    "id": "riverflow-25-2",
+    "title": "Dog at the cafe",
+    "category": "multi-image-composition",
+    "mode": "edit",
+    "ref_count": 2,
+    "source_type": "published",
+    "model_version": "2.5 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "A close-up portrait of the dog from photo 2 at dusk, framed from the chest up, sitting on the wet sidewalk directly in front of the cafe from photo 1, right next to the parked bicycle, waiting for its owner and looking slightly past the camera. Camera at the dog's eye level, low to the ground, so the sidewalk is visible beneath it. Behind the dog, softly out of focus: the bicycle at its side and the glowing cafe windows. Warm window light catches its fur and eyes, with a faint cool blue tone from the evening sky. Keep the dog's exact face, fur coloring, and collar.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.5-pro",
+    "preview": "previews/riverflow-25-2.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.5-pro-20260605",
+      "prompt": "A close-up portrait of the dog from photo 2 at dusk, framed from the chest up, sitting on the wet sidewalk directly in front of the cafe from photo 1, right next to the parked bicycle, waiting for its owner and looking slightly past the camera. Camera at the dog's eye level, low to the ground, so the sidewalk is visible beneath it. Behind the dog, softly out of focus: the bicycle at its side and the glowing cafe windows. Warm window light catches its fur and eyes, with a faint cool blue tone from the evening sky. Keep the dog's exact face, fur coloring, and collar.",
+      "n": 1,
+      "input_references": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-0.png"
+          }
+        },
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-1.png"
+          }
+        }
+      ]
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 91004,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/thumb-0.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "input_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-0.png",
+        "media_type": "image/png",
+        "size_bytes": 2113447,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-thumb-0.webp",
+        "width": 1536,
+        "height": 864
+      },
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-1.png",
+        "media_type": "image/png",
+        "size_bytes": 186283,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/d9cad172-8f82-45e9-8d90-76c2e42e35e0/input-thumb-1.webp",
+        "width": 470,
+        "height": 265
+      }
+    ]
+  },
+  {
+    "id": "riverflow-25-3",
+    "title": "Transparent storefront sticker",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "published",
+    "model_version": "2.5 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Circular die-cut sticker badge with a cozy glowing neon storefront icon and crisp bold text \"OpenRouter\", clean white sticker border, flat modern vector-style illustration, vibrant high contrast, isolated on a transparent background.",
+    "creator": "Sourceful",
+    "post_url": "https://openrouter.ai/sourceful/riverflow-v2.5-pro",
+    "preview": "previews/riverflow-25-3.jpg",
+    "date_added": "2026-12-23",
+    "likes": 0,
+    "image_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/1d117406-1ae4-4da5-beea-eb14c6c5a235/original-0.webp",
+    "request": {
+      "model": "sourceful/riverflow-v2.5-pro-20260605",
+      "prompt": "Circular die-cut sticker badge with a cozy glowing neon storefront icon and crisp bold text \"OpenRouter\", clean white sticker border, flat modern vector-style illustration, vibrant high contrast, isolated on a transparent background.",
+      "n": 1,
+      "background": "transparent"
+    },
+    "output_assets": [
+      {
+        "url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/1d117406-1ae4-4da5-beea-eb14c6c5a235/original-0.webp",
+        "media_type": "image/webp",
+        "size_bytes": 74376,
+        "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/sourceful/riverflow-v2.5-pro-20260605/1d117406-1ae4-4da5-beea-eb14c6c5a235/thumb-0.webp",
+        "width": 1024,
+        "height": 1024
+      }
+    ],
+    "input_assets": []
+  },
+  {
+    "id": "fb-orig-01-boxed-tea-product",
+    "title": "Typography & product",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Front-facing studio product photograph of a rigid cream paper tea box standing on a pale celadon stone slab against a warm parchment backdrop. The box has a restrained botanical line drawing of a tea branch and exact printed text only: \"NORTH WINDOW TEA\", \"JASMINE OOLONG\", and \"20 SACHETS\". Use a high-contrast charcoal serif for the first line and a small clean sans-serif for the other two. Soft morning window light from upper left, crisp paper fibers, subtle contact shadow, no extra words, logos, barcodes, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-02-citrus-soda-bottle",
+    "title": "Product & branding",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Luxury commercial product photograph of a clear glass citrus soda bottle on a low travertine plinth, with pale amber liquid, tiny bubbles, and a matte butter-yellow paper label. Set exact lettering on the label: \"SOLARIS\", \"BLOOD ORANGE SODA\", and \"330 ML\". Add one simple red-orange sun disc emblem, controlled studio highlights, a seamless warm ivory background, and a precise soft shadow. No other text, props, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-03-enamel-badge",
+    "title": "Enamel club badge",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Isolated product photograph of a round hard-enamel badge with a brushed brass rim, midnight-blue field, and a small white crescent over two pine silhouettes. The badge lettering must read exactly \"NIGHT WALKERS\" on the upper arc and \"FIELD CLUB\" on the lower arc in legible condensed capitals. Show the metal pin clasp faintly behind the badge, even edge lighting, transparent background, no card, no extra lettering, no watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-04-bakery-menu",
+    "title": "Bakery menu board",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Straight-on photograph of a freestanding black walnut bakery menu board inside a quiet neighborhood shop, lit by warm afternoon window light. Hand-lettered cream text must read exactly: \"MORNING OVEN\"; \"CARDAMOM BUN  6\"; \"RYE LOAF  9\"; \"PLUM TART  7\"; \"COFFEE  4\". Keep the spacing clean, the prices aligned, and the background softly out of focus. No other signs, words, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-05-cosmetics-carton",
+    "title": "Cosmetics carton on mirrored plinth",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Commercial beauty product shot of a tall matte-white cosmetics carton on a smoked-mirror plinth, with a small cobalt-blue glass dropper bottle beside it. Exact carton text only: \"TIDE FORM\", \"MINERAL FACE OIL\", and \"30 ML\". Use an understated geometric wave mark, cool north light, a pale blue-gray seamless background, refined realistic paper creases, and a clean soft reflection. No extra copy, logo, hands, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-06-single-shoe-color",
+    "title": "Single-detail shoe color edit",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Edit @Image1. Change only the leather color of the visible sneaker from white to deep oxblood red with a natural satin finish. Preserve the exact shoe silhouette, stitching, laces, sole, foot position, floor, camera angle, shadows, light direction, and background texture from @Image1. Do not add a second shoe, branding, text, or decorative elements.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-07-watch-dial-edit",
+    "title": "Watch dial detail edit",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Edit @Image1. Replace only the watch dial markers with slim warm-gold baton indices and keep the existing hands, case, crown, strap, wrist, skin texture, reflected window light, focus, and crop exactly unchanged. The result must remain a realistic macro photograph with no new numerals, logo, text, or altered metal surfaces.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-08-chair-fabric-edit",
+    "title": "Chair fabric detail edit",
+    "category": "precise-edits",
+    "mode": "edit",
+    "ref_count": 1,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Edit @Image1. Change only the upholstery fabric on the armchair seat and back to a tightly woven moss-green boucle. Keep the exact chair frame, piping, cushion seams, room, wall color, plant, daylight direction, contact shadow, lens perspective, and framing from @Image1. Do not change any other object or introduce text.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-09-four-ref-summer-lookbook",
+    "title": "Four-reference summer lookbook",
+    "category": "multi-image-composition",
+    "mode": "edit",
+    "ref_count": 4,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Create one full-length editorial lookbook photograph using @Image1 for the model face and hair, @Image2 for the pleated linen shirt, @Image3 for the woven leather sandals, and @Image4 for the sun-bleached courtyard. Keep the model identity and each garment construction faithful to its source, with natural proportions, late-afternoon side light, a 70mm lens perspective, and a calm sand-and-cream palette. No logos or text.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-10-five-ref-record-sleeve",
+    "title": "Five-reference record sleeve",
+    "category": "multi-image-composition",
+    "mode": "edit",
+    "ref_count": 5,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Compose a square gatefold record sleeve from five references. Use @Image1 as the exact portrait, @Image2 as the cobalt paper texture, @Image3 as the hand-drawn star symbol, @Image4 as the black vinyl disc, and @Image5 as the concrete tabletop. Place one clean title in exact text: \"LOW TIDE RADIO\". Preserve the reference portrait features and make the sleeve edges, print grain, and vinyl reflection physically believable. No other words or watermarks.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-11-six-ref-dinner-table",
+    "title": "Six-reference dinner table",
+    "category": "multi-image-composition",
+    "mode": "edit",
+    "ref_count": 6,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Build one top-down dinner table photograph from six references. Use the linen from @Image1, ceramic platter from @Image2, bread from @Image3, wine glasses from @Image4, brass candlesticks from @Image5, and printed menu card from @Image6. Arrange everything on one dark oak table in warm evening candlelight, matching each object shape, glaze, texture, and label faithfully. The menu card must read exactly \"SUPPER AT NINE\" and contain no other readable text.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-12-three-ref-band-poster",
+    "title": "Three-reference band poster",
+    "category": "multi-image-composition",
+    "mode": "edit",
+    "ref_count": 3,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Make a vertical screen-printed concert poster from @Image1 for the vocalist, @Image2 for the red hollow-body guitar, and @Image3 for the warehouse stage. Keep the people and instrument likenesses faithful, with a two-color ink treatment in black and vermilion. Exact typography only: \"ECHO HARBOUR\", \"LIVE IN OSAKA\", and \"FRI 09.18\". Leave generous paper margins and add no other text or logos.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-13-botanical-label",
+    "title": "Botanical label sheet",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Flat-lay photograph of three small amber apothecary jars on uncoated cream paper, each with a separate rectangular label and a fine botanical ink drawing. The labels must read exactly \"MOSS TONIC\", \"FERN WATER\", and \"ROOT SALVE\", one name per jar, with no other words. Use precise black serif lettering, a muted sage and rust palette, soft overhead daylight, visible paper grain, and clean spacing. No hands, extra labels, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-14-folded-city-map",
+    "title": "Folded city map poster",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Top-down editorial photograph of a folded illustrated city map on a blue-gray desk beside a brass compass. The map title must read exactly \"RIVER DISTRICT\" in large dark-green capitals, with three small route labels reading \"NORTH GATE\", \"OLD MARKET\", and \"EAST PIER\". Draw believable streets and water lines without adding any other legible text, keep the paper folds natural, and use soft directional daylight.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-15-transparent-plant-cutout",
+    "title": "Transparent plant cut-out",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Create a clean isolated cut-out of a single potted bird-of-paradise plant, including every leaf, stem, pot rim, and a soft natural contact shadow that fades away. Use a transparent background with crisp but realistic leaf edges, accurate green variation, and no floor, room, text, or watermark. Keep the full plant inside the frame with generous margin.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-16-transparent-ribbon-badge",
+    "title": "Transparent ribbon badge",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Create an isolated transparent-background badge made from a small brushed-gold medallion and a folded navy ribbon. Exact lettering on the medallion: \"HANDMADE\". Exact lettering on the ribbon: \"EST. 2026\". Make the metal embossing and folded fabric physically realistic, keep the edges clean, use PNG-compatible transparency, and add no other icons, words, shadows, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-17-transparent-sneaker",
+    "title": "Transparent sneaker cut-out",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Studio cut-out of one low-top cream leather sneaker with forest-green laces, shown in a clean three-quarter view on a transparent background. Preserve realistic stitching, outsole texture, eyelets, and subtle ambient occlusion beneath the sole without adding a floor. No brand marks, text, extra shoes, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-18-camping-mug-product",
+    "title": "Camping mug product shot",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Commercial product photograph of a speckled enamel camping mug on a square slate block against a muted ochre studio backdrop. The mug has a small navy mountain icon and exact text \"TRAIL BREAK\" centered beneath it. Show realistic enamel chips at the rim, controlled side light, a soft grounding shadow, and no other text, props, hands, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-19-headphones-product",
+    "title": "Headphones product shot",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "High-end product photograph of matte-black over-ear headphones resting on a folded stone-gray felt block. Add one tiny embossed copper wordmark reading exactly \"AERIS\" on the outer ear cup. Use a dark charcoal seamless background, precise rim light, visible leather grain on the ear pads, and a restrained reflection. No cables, extra words, hands, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-20-skin-serum-trio",
+    "title": "Skin serum trio",
+    "category": "product-branding",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Luxury skincare campaign still life with three frosted glass serum bottles arranged on pale limestone, each bottle carrying a legible cream label. Exact labels are \"DAWN\", \"NOON\", and \"DUSK\" with the shared subline \"BARRIER SERUM\". Use a soft peach-to-ivory gradient background, diffused daylight, clean highlights, realistic liquid levels, and no extra copy or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-21-portrait-red-coat",
+    "title": "Red coat editorial portrait",
+    "category": "editorial-portraits",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "4:5",
+    "language": "en",
+    "prompt": "Editorial portrait on medium-format color film of a woman with short dark curls in a structured vermilion wool coat, standing beside a tall rain-streaked window. Keep her expression quiet and direct, skin texture natural, soft gray daylight from frame left, subtle red reflection on the wall, 80mm lens compression, and a restrained magazine color grade. No text or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-22-portrait-silver-jacket",
+    "title": "Silver jacket studio portrait",
+    "category": "editorial-portraits",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "4:5",
+    "language": "en",
+    "prompt": "Three-quarter fashion portrait of a man with close-cropped hair wearing a softly reflective silver nylon jacket against a deep plum seamless studio background. Use one large feathered key from upper right, a controlled cool rim on the shoulder, realistic pores and fine fabric folds, a 105mm portrait lens, and a composed neutral expression. No jewelry text, logos, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-23-diner-film-still",
+    "title": "Diner film still",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Candid 16mm film still from outside a rain-streaked roadside diner window at midnight. A cook in a pale apron sits alone at the counter with a mug, warm sodium lights inside contrasting with cyan reflections on the glass. Use organic grain, slight halation, soft focus falloff, and an unposed quiet mood. Keep every sign out of focus so no readable text appears.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-24-night-train-platform",
+    "title": "Night train platform",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Wide cinematic frame of an empty rural train platform just before dawn, one red enamel bench under a green metal canopy and a single warm lamp reflected in wet concrete. A distant train headlight glows through blue mist, with realistic atmospheric perspective, restrained 35mm grain, and deep but readable shadows. No people, signage, logos, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-25-desert-roadside-motel",
+    "title": "Desert roadside motel",
+    "category": "cinematic-scenes",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "16:9",
+    "language": "en",
+    "prompt": "Anamorphic cinematic still of a small turquoise roadside motel in a high desert valley at late sunset, with one glowing room, a dusty red pickup, and long shadows crossing the gravel lot. Use warm highlights, cool violet sky, subtle lens flare, realistic stucco and asphalt, and a quiet storybook composition. Do not add readable signs, extra vehicles, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-26-glasshouse-interior",
+    "title": "Glasshouse interior",
+    "category": "landscapes-interiors",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Architectural interior photograph of a narrow glasshouse reading room in winter, with black steel mullions, a walnut table, two linen chairs, and a tall fern silhouetted against falling snow. Soft overcast light fills the room, condensation beads on the glass, and the composition uses straight verticals, realistic wood grain, and calm neutral colors. No people, text, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-27-coastal-cabana",
+    "title": "Coastal cabana",
+    "category": "landscapes-interiors",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Editorial travel photograph of a small canvas cabana on a wind-swept Atlantic beach, with a striped deck chair, folded towel, and a ceramic pitcher of wild grasses. Pale morning sun, low dunes, sea haze, and natural footprints create a believable sense of place. Keep the horizon level, materials realistic, and frame free of people, text, and watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-28-ceramic-workshop",
+    "title": "Ceramic workshop",
+    "category": "landscapes-interiors",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Documentary photograph inside a working ceramic workshop, showing a long scarred oak bench with three unfired bowls, a plaster mold, clay tools, and a high window casting cool rectangular light. Capture dust in the air, imperfect surfaces, and accurate scale with a 50mm lens. No people, labels, signs, text, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-29-architecture-poster-cutaway",
+    "title": "Architecture poster cutaway",
+    "category": "typography-layouts",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Clean isometric cutaway illustration of a compact timber sauna beside a rocky lake, printed on warm white drafting paper with crisp charcoal lines and muted ochre washes. Add exactly four labels with thin leader lines: \"CEDAR WALL\", \"STONE HEATER\", \"LAKE DECK\", and \"RAINWATER TANK\". Keep the labels legible, the geometry coherent, and add no other text, border, legend, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  },
+  {
+    "id": "fb-orig-30-logo-sticker-sheet",
+    "title": "Logo sticker sheet",
+    "category": "cutouts-packaging",
+    "mode": "text-to-image",
+    "ref_count": 0,
+    "source_type": "original",
+    "model_version": "2.7 Pro",
+    "aspect_ratio": "1:1",
+    "language": "en",
+    "prompt": "Top-down product photograph of a small sheet of three die-cut stickers on a clean off-white desk. Each sticker has a different simple mark: a sun, a wave, and a mountain, with exact lettering beneath each mark reading \"SOL\", \"TIDE\", and \"RIDGE\". Use matte vinyl, crisp cuts, slight edge lift, soft daylight, and no additional words, packaging, or watermark.",
+    "creator": "Freebeat",
+    "post_url": "",
+    "preview": "",
+    "date_added": "2026-12-23",
+    "likes": 0
+  }
+]

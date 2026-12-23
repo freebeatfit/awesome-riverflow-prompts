@@ -1,0 +1,51 @@
+name: Add a Riverflow prompt
+description: Share a verified Sourceful Riverflow prompt with its public output image and exact model version.
+title: 'Add Riverflow prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original post or source URL
+      description: Link to the public page showing the Riverflow output image and the model version.
+      placeholder: https://openrouter.ai/sourceful/riverflow-v2.7-pro
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt verbatim as published. Include any @Image1/@Image2 reference instructions for edits.
+    validations:
+      required: true
+  - type: input
+    id: model-version
+    attributes:
+      label: Exact Riverflow model version
+      description: For example 2.7 Pro, 2.6 Pro, or 2.5 Pro.
+      placeholder: 2.7 Pro
+    validations:
+      required: true
+  - type: input
+    id: image-title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation mode
+      options:
+        - text-to-image
+        - edit
+    validations:
+      required: true
+  - type: input
+    id: ref-count
+    attributes:
+      label: Reference image count
+      description: Leave as 0 for text-to-image, or enter 1 to 10 for an edit or composition.
+      placeholder: '0'
+    validations:
+      required: false
