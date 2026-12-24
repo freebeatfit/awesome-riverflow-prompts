@@ -4,17 +4,17 @@
 
 GPT Image 2 프롬프트를 찾으시나요? 자매 저장소: [Awesome GPT Image 2 Prompts](https://github.com/freebeatfit/awesome-gpt-image-2-prompts)
 
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="240" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="240" alt="Verdant serum bottle" title="Verdant serum bottle"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="240" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a></p>
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="240" alt="Dog at the cafe" title="Dog at the cafe"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="240" alt="Spring storefront transformation" title="Spring storefront transformation"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="240" alt="Snowy night storefront" title="Snowy night storefront"></a></p>
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="240" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="240" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="240" alt="Verdant serum bottle" title="Verdant serum bottle"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="240" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="240" alt="Dog at the cafe" title="Dog at the cafe"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="240" alt="Spring storefront transformation" title="Spring storefront transformation"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="240" alt="Snowy night storefront" title="Snowy night storefront"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="240" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a></p>
 
 **총 41개 프롬프트(공개 사례 11개·미리보기 포함 · Freebeat 오리지널 30개), 매일 업데이트**
 
-**[▶ Freebeat AI 이미지 생성기 열기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7)**
+**[▶ Riverflow 2.7 이미지 생성기 열기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7)**
 
 **Riverflow V2.7 Pro**는 이미지 생성과 편집을 하나로 처리하는 Sourceful의 이미지 모델로, 2026년 12월 21일부터 OpenRouter에서 제공됩니다. 참조 이미지는 최대 **10장**, 출력은 최대 **4K**이며 투명 배경을 지원합니다.
 
-검증된 Riverflow 프롬프트와 패키지, 포스터, 로고, 배지, 라벨, 메뉴, 투명 배경 컷아웃, 제품 사진, 정밀 편집, 다중 참조 합성을 위한 Freebeat 오리지널 프롬프트를 제공합니다. Riverflow는 Freebeat에 곧 추가됩니다. 그때까지 링크는 GPT-Image 2.6 Sunburst를 사용하는 Freebeat 이미지 생성기를 엽니다.
+검증된 Riverflow 프롬프트와 패키지, 포스터, 로고, 배지, 라벨, 메뉴, 투명 배경 컷아웃, 제품 사진, 정밀 편집, 다중 참조 합성을 위한 Freebeat 오리지널 프롬프트를 제공합니다. Freebeat 링크는 Riverflow V2.7 Pro 페이지로 연결되며, 브라우저에서 바로 이미지를 생성하고 편집할 수 있습니다.
 
 ## README vs. Freebeat 원클릭 도구
 
@@ -24,7 +24,7 @@ GPT Image 2 프롬프트를 찾으시나요? 자매 저장소: [Awesome GPT Imag
 | **입력** | 프롬프트와 참조 이미지 업로드를 직접 관리 | 한 공간에서 이미지 생성과 편집 |
 | **크기·비율** | 요청에서 크기나 비율 지정 | 파라미터 없이 자주 쓰는 형식 선택 |
 | **영상·음악** | 정지 이미지만 지원 | 완성 이미지를 사운드 영상이나 비트 동기화 MV로 확장 |
-| **현재 모델** | Riverflow 프롬프트 아카이브 | Riverflow 추가 전에는 GPT-Image 2.6 Sunburst 사용 |
+| **현재 모델** | Riverflow 프롬프트 아카이브 | Riverflow V2.7 Pro 페이지(사용 중인 모델을 생성기 옆에 표시) |
 
 ## 목차
 
@@ -45,9 +45,9 @@ GPT Image 2 프롬프트를 찾으시나요? 자매 저장소: [Awesome GPT Imag
 <a id="riverflow-27-1"></a>
 ### Spring storefront transformation
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="260" alt="Spring storefront transformation" title="Spring storefront transformation"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="260" alt="Spring storefront transformation" title="Spring storefront transformation"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-1)**
 
 <details>
 <summary>프롬프트</summary>
@@ -61,9 +61,9 @@ Transform this snowy winter storefront into a warm golden-hour spring afternoon.
 <a id="riverflow-26-2"></a>
 ### Neighborhood flower shop
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-2)**
 
 <details>
 <summary>프롬프트</summary>
@@ -77,9 +77,9 @@ Transform this storefront into a tasteful neighborhood flower shop on a bright, 
 <a id="riverflow-25-1"></a>
 ### Neighborhood flower shop
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-1"><img src="previews/riverflow-25-1.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-1"><img src="previews/riverflow-25-1.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-1)**
 
 <details>
 <summary>프롬프트</summary>
@@ -93,7 +93,7 @@ Transform this storefront into a tasteful neighborhood flower shop on a bright, 
 <a id="fb-orig-06-single-shoe-color"></a>
 ### Single-detail shoe color edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-06-single-shoe-color)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-06-single-shoe-color)**
 
 <details>
 <summary>프롬프트</summary>
@@ -107,7 +107,7 @@ Edit @Image1. Change only the leather color of the visible sneaker from white to
 <a id="fb-orig-07-watch-dial-edit"></a>
 ### Watch dial detail edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-07-watch-dial-edit)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-07-watch-dial-edit)**
 
 <details>
 <summary>프롬프트</summary>
@@ -121,7 +121,7 @@ Edit @Image1. Replace only the watch dial markers with slim warm-gold baton indi
 <a id="fb-orig-08-chair-fabric-edit"></a>
 ### Chair fabric detail edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-08-chair-fabric-edit)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 1 ref` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-08-chair-fabric-edit)**
 
 <details>
 <summary>프롬프트</summary>
@@ -138,9 +138,9 @@ Edit @Image1. Change only the upholstery fabric on the armchair seat and back to
 <a id="riverflow-25-2"></a>
 ### Dog at the cafe
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="260" alt="Dog at the cafe" title="Dog at the cafe"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="260" alt="Dog at the cafe" title="Dog at the cafe"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `edit · 2 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `edit · 2 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-2)**
 
 <details>
 <summary>프롬프트</summary>
@@ -154,7 +154,7 @@ A close-up portrait of the dog from photo 2 at dusk, framed from the chest up, s
 <a id="fb-orig-09-four-ref-summer-lookbook"></a>
 ### Four-reference summer lookbook
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 4 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-09-four-ref-summer-lookbook)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 4 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-09-four-ref-summer-lookbook)**
 
 <details>
 <summary>프롬프트</summary>
@@ -168,7 +168,7 @@ Create one full-length editorial lookbook photograph using @Image1 for the model
 <a id="fb-orig-10-five-ref-record-sleeve"></a>
 ### Five-reference record sleeve
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 5 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-10-five-ref-record-sleeve)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 5 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-10-five-ref-record-sleeve)**
 
 <details>
 <summary>프롬프트</summary>
@@ -182,7 +182,7 @@ Compose a square gatefold record sleeve from five references. Use @Image1 as the
 <a id="fb-orig-11-six-ref-dinner-table"></a>
 ### Six-reference dinner table
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 6 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-11-six-ref-dinner-table)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 6 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-11-six-ref-dinner-table)**
 
 <details>
 <summary>프롬프트</summary>
@@ -196,7 +196,7 @@ Build one top-down dinner table photograph from six references. Use the linen fr
 <a id="fb-orig-12-three-ref-band-poster"></a>
 ### Three-reference band poster
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 3 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-12-three-ref-band-poster)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `edit · 3 refs` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-12-three-ref-band-poster)**
 
 <details>
 <summary>프롬프트</summary>
@@ -213,9 +213,9 @@ Make a vertical screen-printed concert poster from @Image1 for the vocalist, @Im
 <a id="riverflow-27-0"></a>
 ### Snowy storefront at blue hour
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="260" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="260" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-0)**
 
 <details>
 <summary>프롬프트</summary>
@@ -229,7 +229,7 @@ Editorial architectural photograph of a contemporary neighborhood storefront on 
 <a id="fb-orig-01-boxed-tea-product"></a>
 ### Typography &amp; product
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-01-boxed-tea-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-01-boxed-tea-product)**
 
 <details>
 <summary>프롬프트</summary>
@@ -243,7 +243,7 @@ Front-facing studio product photograph of a rigid cream paper tea box standing o
 <a id="fb-orig-04-bakery-menu"></a>
 ### Bakery menu board
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-04-bakery-menu)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-04-bakery-menu)**
 
 <details>
 <summary>프롬프트</summary>
@@ -257,7 +257,7 @@ Straight-on photograph of a freestanding black walnut bakery menu board inside a
 <a id="fb-orig-13-botanical-label"></a>
 ### Botanical label sheet
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-13-botanical-label)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-13-botanical-label)**
 
 <details>
 <summary>프롬프트</summary>
@@ -271,7 +271,7 @@ Flat-lay photograph of three small amber apothecary jars on uncoated cream paper
 <a id="fb-orig-14-folded-city-map"></a>
 ### Folded city map poster
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-14-folded-city-map)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-14-folded-city-map)**
 
 <details>
 <summary>프롬프트</summary>
@@ -285,7 +285,7 @@ Top-down editorial photograph of a folded illustrated city map on a blue-gray de
 <a id="fb-orig-29-architecture-poster-cutaway"></a>
 ### Architecture poster cutaway
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-29-architecture-poster-cutaway)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-29-architecture-poster-cutaway)**
 
 <details>
 <summary>프롬프트</summary>
@@ -302,9 +302,9 @@ Clean isometric cutaway illustration of a compact timber sauna beside a rocky la
 <a id="riverflow-27-2"></a>
 ### Verdant serum bottle
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="260" alt="Verdant serum bottle" title="Verdant serum bottle"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="260" alt="Verdant serum bottle" title="Verdant serum bottle"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-2)**
 
 <details>
 <summary>프롬프트</summary>
@@ -318,7 +318,7 @@ Luxury commercial studio product photograph of a frosted amber glass dropper ser
 <a id="fb-orig-02-citrus-soda-bottle"></a>
 ### Product &amp; branding
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-02-citrus-soda-bottle)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-02-citrus-soda-bottle)**
 
 <details>
 <summary>프롬프트</summary>
@@ -332,7 +332,7 @@ Luxury commercial product photograph of a clear glass citrus soda bottle on a lo
 <a id="fb-orig-05-cosmetics-carton"></a>
 ### Cosmetics carton on mirrored plinth
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-05-cosmetics-carton)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-05-cosmetics-carton)**
 
 <details>
 <summary>프롬프트</summary>
@@ -346,7 +346,7 @@ Commercial beauty product shot of a tall matte-white cosmetics carton on a smoke
 <a id="fb-orig-18-camping-mug-product"></a>
 ### Camping mug product shot
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-18-camping-mug-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-18-camping-mug-product)**
 
 <details>
 <summary>프롬프트</summary>
@@ -360,7 +360,7 @@ Commercial product photograph of a speckled enamel camping mug on a square slate
 <a id="fb-orig-19-headphones-product"></a>
 ### Headphones product shot
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-19-headphones-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-19-headphones-product)**
 
 <details>
 <summary>프롬프트</summary>
@@ -374,7 +374,7 @@ High-end product photograph of matte-black over-ear headphones resting on a fold
 <a id="fb-orig-20-skin-serum-trio"></a>
 ### Skin serum trio
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-20-skin-serum-trio)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-20-skin-serum-trio)**
 
 <details>
 <summary>프롬프트</summary>
@@ -391,9 +391,9 @@ Luxury skincare campaign still life with three frosted glass serum bottles arran
 <a id="riverflow-26-3"></a>
 ### Transparent storefront sticker
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-3)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-3)**
 
 <details>
 <summary>프롬프트</summary>
@@ -407,9 +407,9 @@ Circular die-cut sticker badge with a cozy glowing neon storefront icon and cris
 <a id="riverflow-25-3"></a>
 ### Transparent storefront sticker
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-3"><img src="previews/riverflow-25-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-3"><img src="previews/riverflow-25-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-3)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-3)**
 
 <details>
 <summary>프롬프트</summary>
@@ -423,7 +423,7 @@ Circular die-cut sticker badge with a cozy glowing neon storefront icon and cris
 <a id="fb-orig-03-enamel-badge"></a>
 ### Enamel club badge
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-03-enamel-badge)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-03-enamel-badge)**
 
 <details>
 <summary>프롬프트</summary>
@@ -437,7 +437,7 @@ Isolated product photograph of a round hard-enamel badge with a brushed brass ri
 <a id="fb-orig-15-transparent-plant-cutout"></a>
 ### Transparent plant cut-out
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-15-transparent-plant-cutout)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-15-transparent-plant-cutout)**
 
 <details>
 <summary>프롬프트</summary>
@@ -451,7 +451,7 @@ Create a clean isolated cut-out of a single potted bird-of-paradise plant, inclu
 <a id="fb-orig-16-transparent-ribbon-badge"></a>
 ### Transparent ribbon badge
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-16-transparent-ribbon-badge)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-16-transparent-ribbon-badge)**
 
 <details>
 <summary>프롬프트</summary>
@@ -465,7 +465,7 @@ Create an isolated transparent-background badge made from a small brushed-gold m
 <a id="fb-orig-17-transparent-sneaker"></a>
 ### Transparent sneaker cut-out
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-17-transparent-sneaker)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-17-transparent-sneaker)**
 
 <details>
 <summary>프롬프트</summary>
@@ -479,7 +479,7 @@ Studio cut-out of one low-top cream leather sneaker with forest-green laces, sho
 <a id="fb-orig-30-logo-sticker-sheet"></a>
 ### Logo sticker sheet
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-30-logo-sticker-sheet)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-30-logo-sticker-sheet)**
 
 <details>
 <summary>프롬프트</summary>
@@ -496,7 +496,7 @@ Top-down product photograph of a small sheet of three die-cut stickers on a clea
 <a id="fb-orig-21-portrait-red-coat"></a>
 ### Red coat editorial portrait
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-21-portrait-red-coat)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-21-portrait-red-coat)**
 
 <details>
 <summary>프롬프트</summary>
@@ -510,7 +510,7 @@ Editorial portrait on medium-format color film of a woman with short dark curls 
 <a id="fb-orig-22-portrait-silver-jacket"></a>
 ### Silver jacket studio portrait
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-22-portrait-silver-jacket)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-22-portrait-silver-jacket)**
 
 <details>
 <summary>프롬프트</summary>
@@ -527,9 +527,9 @@ Three-quarter fashion portrait of a man with close-cropped hair wearing a softly
 <a id="riverflow-26-0"></a>
 ### Snowy night storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="260" alt="Snowy night storefront" title="Snowy night storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="260" alt="Snowy night storefront" title="Snowy night storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-0)**
 
 <details>
 <summary>프롬프트</summary>
@@ -543,9 +543,9 @@ Editorial architectural photograph of a contemporary neighborhood storefront on 
 <a id="riverflow-26-1"></a>
 ### Twilight storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-1)**
 
 <details>
 <summary>프롬프트</summary>
@@ -559,9 +559,9 @@ Editorial architectural photograph of a contemporary neighborhood storefront at 
 <a id="riverflow-25-0"></a>
 ### Twilight storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-0)**
 
 <details>
 <summary>프롬프트</summary>
@@ -575,7 +575,7 @@ Editorial architectural photograph of a contemporary neighborhood storefront at 
 <a id="fb-orig-23-diner-film-still"></a>
 ### Diner film still
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-23-diner-film-still)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-23-diner-film-still)**
 
 <details>
 <summary>프롬프트</summary>
@@ -589,7 +589,7 @@ Candid 16mm film still from outside a rain-streaked roadside diner window at mid
 <a id="fb-orig-24-night-train-platform"></a>
 ### Night train platform
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-24-night-train-platform)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-24-night-train-platform)**
 
 <details>
 <summary>프롬프트</summary>
@@ -603,7 +603,7 @@ Wide cinematic frame of an empty rural train platform just before dawn, one red 
 <a id="fb-orig-25-desert-roadside-motel"></a>
 ### Desert roadside motel
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-25-desert-roadside-motel)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-25-desert-roadside-motel)**
 
 <details>
 <summary>프롬프트</summary>
@@ -620,7 +620,7 @@ Anamorphic cinematic still of a small turquoise roadside motel in a high desert 
 <a id="fb-orig-26-glasshouse-interior"></a>
 ### Glasshouse interior
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-26-glasshouse-interior)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-26-glasshouse-interior)**
 
 <details>
 <summary>프롬프트</summary>
@@ -634,7 +634,7 @@ Architectural interior photograph of a narrow glasshouse reading room in winter,
 <a id="fb-orig-27-coastal-cabana"></a>
 ### Coastal cabana
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-27-coastal-cabana)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-27-coastal-cabana)**
 
 <details>
 <summary>프롬프트</summary>
@@ -648,7 +648,7 @@ Editorial travel photograph of a small canvas cabana on a wind-swept Atlantic be
 <a id="fb-orig-28-ceramic-workshop"></a>
 ### Ceramic workshop
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-28-ceramic-workshop)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `text-to-image` · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-28-ceramic-workshop)**
 
 <details>
 <summary>프롬프트</summary>

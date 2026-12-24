@@ -9,4 +9,4 @@ These are the model claims used in this repository. Riverflow V2.7 Pro is made b
 - DeMottle cleanup is optional for blotchy areas, and up to two custom fonts can be used. [OpenRouter model page](https://openrouter.ai/sourceful/riverflow-v2.7-pro)
 - An integrated reasoning model plans multi-step edits and judges candidates before accepting a result. [OpenRouter model page](https://openrouter.ai/sourceful/riverflow-v2.7-pro)
 
-Riverflow is coming to Freebeat. Until then, the Freebeat links in this repository open the GPT-Image 2.6 Sunburst image generator.
+The Freebeat links in this repository open the [Riverflow V2.7 Pro page](https://freebeat.ai/riverflow-2-7-ai-image-generator).

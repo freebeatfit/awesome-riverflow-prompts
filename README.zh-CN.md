@@ -4,17 +4,17 @@
 
 在找 GPT Image 2 提示词？请查看姊妹仓库：[Awesome GPT Image 2 Prompts](https://github.com/freebeatfit/awesome-gpt-image-2-prompts)。
 
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="240" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="240" alt="Verdant serum bottle" title="Verdant serum bottle"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="240" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a></p>
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="240" alt="Dog at the cafe" title="Dog at the cafe"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="240" alt="Spring storefront transformation" title="Spring storefront transformation"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="240" alt="Snowy night storefront" title="Snowy night storefront"></a></p>
-<p align="center"><a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="240" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a> <a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="240" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="240" alt="Verdant serum bottle" title="Verdant serum bottle"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="240" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="240" alt="Dog at the cafe" title="Dog at the cafe"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="240" alt="Spring storefront transformation" title="Spring storefront transformation"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="240" alt="Snowy night storefront" title="Snowy night storefront"></a></p>
+<p align="center"><a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="240" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a> <a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="240" alt="Twilight storefront" title="Twilight storefront"></a></p>
 
 **共收录 41 条提示词（11 条公开发布含预览图 · 30 条 Freebeat 原创），每日更新**
 
-**[▶ 打开 Freebeat AI 图像生成器 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7)**
+**[▶ 打开 Riverflow 2.7 图像生成器 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7)**
 
 **Riverflow V2.7 Pro** 是 Sourceful 的图像模型，文生图和图片编辑合在一个模型里，2026 年 12 月 21 日起在 OpenRouter 提供。最多支持 **10 张参考图**，最高输出 **4K**，支持透明背景。
 
-这里收录已核实的 Riverflow 提示词，以及 Freebeat 原创入门提示词，覆盖包装、海报、logo、徽章、标签、菜单、透明背景抠图、产品图、精准局部编辑和多参考图合成。Riverflow 即将加入 Freebeat。在此之前，链接会打开使用 GPT-Image 2.6 Sunburst 的 Freebeat 图像生成器。
+这里收录已核实的 Riverflow 提示词，以及 Freebeat 原创入门提示词，覆盖包装、海报、logo、徽章、标签、菜单、透明背景抠图、产品图、精准局部编辑和多参考图合成。Freebeat 链接会打开 Riverflow V2.7 Pro 页面，在浏览器里直接生图和改图。
 
 ## README 手动复制 vs. Freebeat 一键工具
 
@@ -24,7 +24,7 @@
 | **输入支持** | 手动准备提示词与参考图上传 | 同一工作台内完成文生图与图片编辑 |
 | **画面尺寸** | 在自己的请求里指定尺寸或比例 | 无需手写参数即可选择常用格式 |
 | **视频与音乐** | 仅限静态图片 | 可将成图继续生成有声视频或踩点音乐视频 |
-| **当前模型** | Riverflow 提示词参考库 | Riverflow 加入前，Freebeat 使用 GPT-Image 2.6 Sunburst |
+| **当前模型** | Riverflow 提示词参考库 | Riverflow V2.7 Pro 页面，生成框旁标明当前使用的模型 |
 
 ## 目录
 
@@ -45,9 +45,9 @@
 <a id="riverflow-27-1"></a>
 ### Spring storefront transformation
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="260" alt="Spring storefront transformation" title="Spring storefront transformation"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-1"><img src="previews/riverflow-27-1.jpg" width="260" alt="Spring storefront transformation" title="Spring storefront transformation"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-1)**
 
 <details>
 <summary>提示词</summary>
@@ -61,9 +61,9 @@ Transform this snowy winter storefront into a warm golden-hour spring afternoon.
 <a id="riverflow-26-2"></a>
 ### Neighborhood flower shop
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-2"><img src="previews/riverflow-26-2.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-2)**
 
 <details>
 <summary>提示词</summary>
@@ -77,9 +77,9 @@ Transform this storefront into a tasteful neighborhood flower shop on a bright, 
 <a id="riverflow-25-1"></a>
 ### Neighborhood flower shop
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-1"><img src="previews/riverflow-25-1.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-1"><img src="previews/riverflow-25-1.jpg" width="260" alt="Neighborhood flower shop" title="Neighborhood flower shop"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-1)**
 
 <details>
 <summary>提示词</summary>
@@ -93,7 +93,7 @@ Transform this storefront into a tasteful neighborhood flower shop on a bright, 
 <a id="fb-orig-06-single-shoe-color"></a>
 ### Single-detail shoe color edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-06-single-shoe-color)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-06-single-shoe-color)**
 
 <details>
 <summary>提示词</summary>
@@ -107,7 +107,7 @@ Edit @Image1. Change only the leather color of the visible sneaker from white to
 <a id="fb-orig-07-watch-dial-edit"></a>
 ### Watch dial detail edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-07-watch-dial-edit)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-07-watch-dial-edit)**
 
 <details>
 <summary>提示词</summary>
@@ -121,7 +121,7 @@ Edit @Image1. Replace only the watch dial markers with slim warm-gold baton indi
 <a id="fb-orig-08-chair-fabric-edit"></a>
 ### Chair fabric detail edit
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-08-chair-fabric-edit)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 1 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-08-chair-fabric-edit)**
 
 <details>
 <summary>提示词</summary>
@@ -138,9 +138,9 @@ Edit @Image1. Change only the upholstery fabric on the armchair seat and back to
 <a id="riverflow-25-2"></a>
 ### Dog at the cafe
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="260" alt="Dog at the cafe" title="Dog at the cafe"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-2"><img src="previews/riverflow-25-2.jpg" width="260" alt="Dog at the cafe" title="Dog at the cafe"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `编辑 · 2 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-2)**
 
 <details>
 <summary>提示词</summary>
@@ -154,7 +154,7 @@ A close-up portrait of the dog from photo 2 at dusk, framed from the chest up, s
 <a id="fb-orig-09-four-ref-summer-lookbook"></a>
 ### Four-reference summer lookbook
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 4 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-09-four-ref-summer-lookbook)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 4 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-09-four-ref-summer-lookbook)**
 
 <details>
 <summary>提示词</summary>
@@ -168,7 +168,7 @@ Create one full-length editorial lookbook photograph using @Image1 for the model
 <a id="fb-orig-10-five-ref-record-sleeve"></a>
 ### Five-reference record sleeve
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 5 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-10-five-ref-record-sleeve)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 5 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-10-five-ref-record-sleeve)**
 
 <details>
 <summary>提示词</summary>
@@ -182,7 +182,7 @@ Compose a square gatefold record sleeve from five references. Use @Image1 as the
 <a id="fb-orig-11-six-ref-dinner-table"></a>
 ### Six-reference dinner table
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 6 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-11-six-ref-dinner-table)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 6 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-11-six-ref-dinner-table)**
 
 <details>
 <summary>提示词</summary>
@@ -196,7 +196,7 @@ Build one top-down dinner table photograph from six references. Use the linen fr
 <a id="fb-orig-12-three-ref-band-poster"></a>
 ### Three-reference band poster
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-12-three-ref-band-poster)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `编辑 · 3 张参考图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-12-three-ref-band-poster)**
 
 <details>
 <summary>提示词</summary>
@@ -213,9 +213,9 @@ Make a vertical screen-printed concert poster from @Image1 for the vocalist, @Im
 <a id="riverflow-27-0"></a>
 ### Snowy storefront at blue hour
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="260" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-0"><img src="previews/riverflow-27-0.jpg" width="260" alt="Snowy storefront at blue hour" title="Snowy storefront at blue hour"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-0)**
 
 <details>
 <summary>提示词</summary>
@@ -229,7 +229,7 @@ Editorial architectural photograph of a contemporary neighborhood storefront on 
 <a id="fb-orig-01-boxed-tea-product"></a>
 ### Typography &amp; product
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-01-boxed-tea-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-01-boxed-tea-product)**
 
 <details>
 <summary>提示词</summary>
@@ -243,7 +243,7 @@ Front-facing studio product photograph of a rigid cream paper tea box standing o
 <a id="fb-orig-04-bakery-menu"></a>
 ### Bakery menu board
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-04-bakery-menu)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-04-bakery-menu)**
 
 <details>
 <summary>提示词</summary>
@@ -257,7 +257,7 @@ Straight-on photograph of a freestanding black walnut bakery menu board inside a
 <a id="fb-orig-13-botanical-label"></a>
 ### Botanical label sheet
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-13-botanical-label)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-13-botanical-label)**
 
 <details>
 <summary>提示词</summary>
@@ -271,7 +271,7 @@ Flat-lay photograph of three small amber apothecary jars on uncoated cream paper
 <a id="fb-orig-14-folded-city-map"></a>
 ### Folded city map poster
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-14-folded-city-map)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-14-folded-city-map)**
 
 <details>
 <summary>提示词</summary>
@@ -285,7 +285,7 @@ Top-down editorial photograph of a folded illustrated city map on a blue-gray de
 <a id="fb-orig-29-architecture-poster-cutaway"></a>
 ### Architecture poster cutaway
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-29-architecture-poster-cutaway)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-29-architecture-poster-cutaway)**
 
 <details>
 <summary>提示词</summary>
@@ -302,9 +302,9 @@ Clean isometric cutaway illustration of a compact timber sauna beside a rocky la
 <a id="riverflow-27-2"></a>
 ### Verdant serum bottle
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="260" alt="Verdant serum bottle" title="Verdant serum bottle"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-27-2"><img src="previews/riverflow-27-2.jpg" width="260" alt="Verdant serum bottle" title="Verdant serum bottle"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-2)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.7-pro) · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-27-2)**
 
 <details>
 <summary>提示词</summary>
@@ -318,7 +318,7 @@ Luxury commercial studio product photograph of a frosted amber glass dropper ser
 <a id="fb-orig-02-citrus-soda-bottle"></a>
 ### Product &amp; branding
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-02-citrus-soda-bottle)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-02-citrus-soda-bottle)**
 
 <details>
 <summary>提示词</summary>
@@ -332,7 +332,7 @@ Luxury commercial product photograph of a clear glass citrus soda bottle on a lo
 <a id="fb-orig-05-cosmetics-carton"></a>
 ### Cosmetics carton on mirrored plinth
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-05-cosmetics-carton)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-05-cosmetics-carton)**
 
 <details>
 <summary>提示词</summary>
@@ -346,7 +346,7 @@ Commercial beauty product shot of a tall matte-white cosmetics carton on a smoke
 <a id="fb-orig-18-camping-mug-product"></a>
 ### Camping mug product shot
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-18-camping-mug-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-18-camping-mug-product)**
 
 <details>
 <summary>提示词</summary>
@@ -360,7 +360,7 @@ Commercial product photograph of a speckled enamel camping mug on a square slate
 <a id="fb-orig-19-headphones-product"></a>
 ### Headphones product shot
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-19-headphones-product)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-19-headphones-product)**
 
 <details>
 <summary>提示词</summary>
@@ -374,7 +374,7 @@ High-end product photograph of matte-black over-ear headphones resting on a fold
 <a id="fb-orig-20-skin-serum-trio"></a>
 ### Skin serum trio
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-20-skin-serum-trio)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-20-skin-serum-trio)**
 
 <details>
 <summary>提示词</summary>
@@ -391,9 +391,9 @@ Luxury skincare campaign still life with three frosted glass serum bottles arran
 <a id="riverflow-26-3"></a>
 ### Transparent storefront sticker
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-3"><img src="previews/riverflow-26-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-3)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-3)**
 
 <details>
 <summary>提示词</summary>
@@ -407,9 +407,9 @@ Circular die-cut sticker badge with a cozy glowing neon storefront icon and cris
 <a id="riverflow-25-3"></a>
 ### Transparent storefront sticker
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-3"><img src="previews/riverflow-25-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-3"><img src="previews/riverflow-25-3.jpg" width="260" alt="Transparent storefront sticker" title="Transparent storefront sticker"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-3)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-3)**
 
 <details>
 <summary>提示词</summary>
@@ -423,7 +423,7 @@ Circular die-cut sticker badge with a cozy glowing neon storefront icon and cris
 <a id="fb-orig-03-enamel-badge"></a>
 ### Enamel club badge
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-03-enamel-badge)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-03-enamel-badge)**
 
 <details>
 <summary>提示词</summary>
@@ -437,7 +437,7 @@ Isolated product photograph of a round hard-enamel badge with a brushed brass ri
 <a id="fb-orig-15-transparent-plant-cutout"></a>
 ### Transparent plant cut-out
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-15-transparent-plant-cutout)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-15-transparent-plant-cutout)**
 
 <details>
 <summary>提示词</summary>
@@ -451,7 +451,7 @@ Create a clean isolated cut-out of a single potted bird-of-paradise plant, inclu
 <a id="fb-orig-16-transparent-ribbon-badge"></a>
 ### Transparent ribbon badge
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-16-transparent-ribbon-badge)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-16-transparent-ribbon-badge)**
 
 <details>
 <summary>提示词</summary>
@@ -465,7 +465,7 @@ Create an isolated transparent-background badge made from a small brushed-gold m
 <a id="fb-orig-17-transparent-sneaker"></a>
 ### Transparent sneaker cut-out
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-17-transparent-sneaker)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-17-transparent-sneaker)**
 
 <details>
 <summary>提示词</summary>
@@ -479,7 +479,7 @@ Studio cut-out of one low-top cream leather sneaker with forest-green laces, sho
 <a id="fb-orig-30-logo-sticker-sheet"></a>
 ### Logo sticker sheet
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-30-logo-sticker-sheet)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-30-logo-sticker-sheet)**
 
 <details>
 <summary>提示词</summary>
@@ -496,7 +496,7 @@ Top-down product photograph of a small sheet of three die-cut stickers on a clea
 <a id="fb-orig-21-portrait-red-coat"></a>
 ### Red coat editorial portrait
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-21-portrait-red-coat)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-21-portrait-red-coat)**
 
 <details>
 <summary>提示词</summary>
@@ -510,7 +510,7 @@ Editorial portrait on medium-format color film of a woman with short dark curls 
 <a id="fb-orig-22-portrait-silver-jacket"></a>
 ### Silver jacket studio portrait
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-22-portrait-silver-jacket)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-22-portrait-silver-jacket)**
 
 <details>
 <summary>提示词</summary>
@@ -527,9 +527,9 @@ Three-quarter fashion portrait of a man with close-cropped hair wearing a softly
 <a id="riverflow-26-0"></a>
 ### Snowy night storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="260" alt="Snowy night storefront" title="Snowy night storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-0"><img src="previews/riverflow-26-0.jpg" width="260" alt="Snowy night storefront" title="Snowy night storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-0)**
 
 <details>
 <summary>提示词</summary>
@@ -543,9 +543,9 @@ Editorial architectural photograph of a contemporary neighborhood storefront on 
 <a id="riverflow-26-1"></a>
 ### Twilight storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-26-1"><img src="previews/riverflow-26-1.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-1)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.6-pro) · **Riverflow 2.6 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-26-1)**
 
 <details>
 <summary>提示词</summary>
@@ -559,9 +559,9 @@ Editorial architectural photograph of a contemporary neighborhood storefront at 
 <a id="riverflow-25-0"></a>
 ### Twilight storefront
 
-<a href="https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
+<a href="https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=riverflow-2-7&amp;prompt_id=riverflow-25-0"><img src="previews/riverflow-25-0.jpg" width="260" alt="Twilight storefront" title="Twilight storefront"></a>
 
-[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-0)**
+[@Sourceful](https://openrouter.ai/sourceful/riverflow-v2.5-pro) · **Riverflow 2.5 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=riverflow-25-0)**
 
 <details>
 <summary>提示词</summary>
@@ -575,7 +575,7 @@ Editorial architectural photograph of a contemporary neighborhood storefront at 
 <a id="fb-orig-23-diner-film-still"></a>
 ### Diner film still
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-23-diner-film-still)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-23-diner-film-still)**
 
 <details>
 <summary>提示词</summary>
@@ -589,7 +589,7 @@ Candid 16mm film still from outside a rain-streaked roadside diner window at mid
 <a id="fb-orig-24-night-train-platform"></a>
 ### Night train platform
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-24-night-train-platform)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-24-night-train-platform)**
 
 <details>
 <summary>提示词</summary>
@@ -603,7 +603,7 @@ Wide cinematic frame of an empty rural train platform just before dawn, one red 
 <a id="fb-orig-25-desert-roadside-motel"></a>
 ### Desert roadside motel
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-25-desert-roadside-motel)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-25-desert-roadside-motel)**
 
 <details>
 <summary>提示词</summary>
@@ -620,7 +620,7 @@ Anamorphic cinematic still of a small turquoise roadside motel in a high desert 
 <a id="fb-orig-26-glasshouse-interior"></a>
 ### Glasshouse interior
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-26-glasshouse-interior)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-26-glasshouse-interior)**
 
 <details>
 <summary>提示词</summary>
@@ -634,7 +634,7 @@ Architectural interior photograph of a narrow glasshouse reading room in winter,
 <a id="fb-orig-27-coastal-cabana"></a>
 ### Coastal cabana
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-27-coastal-cabana)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-27-coastal-cabana)**
 
 <details>
 <summary>提示词</summary>
@@ -648,7 +648,7 @@ Editorial travel photograph of a small canvas cabana on a wind-swept Atlantic be
 <a id="fb-orig-28-ceramic-workshop"></a>
 ### Ceramic workshop
 
-**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-28-ceramic-workshop)**
+**Freebeat original · starter** · **Riverflow 2.7 Pro** · `文生图` · **[在 Freebeat 试做 →](https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7&prompt_id=fb-orig-28-ceramic-workshop)**
 
 <details>
 <summary>提示词</summary>

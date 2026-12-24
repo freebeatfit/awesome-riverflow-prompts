@@ -30,8 +30,8 @@ Open a new session and ask for a Riverflow prompt based on your subject, edit in
 3. Keep the API constraints in [RIVERFLOW-FACTS.md](RIVERFLOW-FACTS.md) in mind. A request can use up to 10 reference images and returns one image.
 4. Return the adapted prompt in a copyable code block. For published entries (`source_type: "published"`), credit `creator`, `model_version`, and `post_url`. For starter entries (`source_type: "original"`), mark it as a Freebeat original.
 
-Riverflow is coming to Freebeat. Until it is available there, use the links below to open Freebeat's GPT-Image 2.6 Sunburst image generator.
+Use the link below to open the Riverflow V2.7 Pro page on Freebeat and run the prompt in the browser.
 
 ```text
-https://freebeat.ai/ai-image-generator?model=gpt-image-2.6-sunburst&utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7
+https://freebeat.ai/riverflow-2-7-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=riverflow-2-7
 ```
